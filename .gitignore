@@ -1,0 +1,9 @@
+# 图片帧与视频(建模参考素材, 大文件不进git)
+ref_videos/
+*.jpg
+*.png
+*.mp4
+# 未来模型资产
+models/
+# 前端依赖(房间工程实装后)
+node_modules/
