@@ -1,4 +1,4 @@
-# 飞鱼房间模板·演示视频37帧分析(BV1fTWG6bEiw,1213整理)
+# WhaleRoom参考素材·飞鱼模板演示视频37帧分析(BV1fTWG6bEiw,1213整理)
 > 来源: B站BV1fTWG6bEiw(185s),L14代调研房间框架的参考视频;每5秒1帧共37张切片存ref_videos/L14模板源/
 > 视频 = DSH安装feiyu-room-template插件(https://github.com/sh2234113/feiyu-room-template)后的房间实机演示+安装流程录屏
 
